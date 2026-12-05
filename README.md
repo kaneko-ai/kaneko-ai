@@ -1,4 +1,4 @@
-### Hi, I'm Yu Kaneko (AiToolLab) 👋
+### Hi, I'm AiToolLab 👋
 Cancer Immunology Researcher & Indie AI Builder. Developing multi-agent research workflows, local LLM benchmarks, and privacy-first bioinformatics desktop/web apps.
 
 #### 🚀 Featured Open-Source & Public Work
